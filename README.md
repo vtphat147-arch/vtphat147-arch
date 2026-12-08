@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.png" alt="Hi, I’m Freddy (@vtphat147-arch)" width="900">
+  <img src="./profile-banner.gif" alt="Hi, I’m Freddy (@vtphat147-arch), with an animated Maomao on the right" width="900">
 </p>
 
 <p align="center">
